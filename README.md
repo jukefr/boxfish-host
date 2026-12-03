@@ -1,6 +1,10 @@
 # [boxfish-host](https://code.juke.fr/kay/boxfish-host)
 fork of the boxfish theme with hostname shown
 
+![Fish](https://img.shields.io/badge/Fish%20Shell-4AAE47?style=flat-square&logo=fishshell&logoColor=white)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue?style=flat-square)](https://github.com/jukefr/boxfish-host/blob/main/LICENSE)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
+
 ## install
 
 ```shell
